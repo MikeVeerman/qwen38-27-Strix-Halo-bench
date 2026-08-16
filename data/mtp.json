@@ -1,0 +1,89 @@
+{
+  "label": "mtp-enabled",
+  "timestamp": "2026-08-16T08:51:22",
+  "n_predict": 256,
+  "summary": {
+    "mean_prompt_per_second": 123.23,
+    "mean_predicted_per_second": 15.29,
+    "long_prefill_tokens": 10863,
+    "long_prefill_per_second": 251.2,
+    "draft_acceptance_pct": 66.4
+  },
+  "results": [
+    {
+      "wall_s": 16.26,
+      "prompt_n": 75,
+      "prompt_ms": 703.373,
+      "prompt_per_second": 106.62905741334967,
+      "predicted_n": 256,
+      "predicted_ms": 15551.639,
+      "predicted_per_second": 16.46128745658255,
+      "draft_n": 237,
+      "draft_n_accepted": 176,
+      "content_sha256": "adfec5b44d4fde3a",
+      "content_head": "We need answer user: \"Write a Python class for a binary search tree with insert,",
+      "name": "code",
+      "kind": "generation"
+    },
+    {
+      "wall_s": 17.02,
+      "prompt_n": 111,
+      "prompt_ms": 751.642,
+      "prompt_per_second": 147.6766865076725,
+      "predicted_n": 256,
+      "predicted_ms": 16175.516,
+      "predicted_per_second": 15.826388475026082,
+      "draft_n": 243,
+      "draft_n_accepted": 173,
+      "content_sha256": "89856a354caab9ca",
+      "content_head": "We need answer math word problem. Need compute carefully.\n\nProblem: Widget facto",
+      "name": "reasoning",
+      "kind": "generation"
+    },
+    {
+      "wall_s": 16.669,
+      "prompt_n": 102,
+      "prompt_ms": 750.587,
+      "prompt_per_second": 135.89364057730816,
+      "predicted_n": 256,
+      "predicted_ms": 15826.013,
+      "predicted_per_second": 16.175899767048087,
+      "draft_n": 239,
+      "draft_n_accepted": 175,
+      "content_sha256": "cb5c2eef2e794120",
+      "content_head": "We need answer user's request: Extract entities from text as JSON with keys pers",
+      "name": "json",
+      "kind": "generation"
+    },
+    {
+      "wall_s": 20.943,
+      "prompt_n": 74,
+      "prompt_ms": 720.49,
+      "prompt_per_second": 102.70787935988008,
+      "predicted_n": 256,
+      "predicted_ms": 20132.215,
+      "predicted_per_second": 12.715938112125269,
+      "draft_n": 301,
+      "draft_n_accepted": 153,
+      "content_sha256": "b1a196b60b56aed5",
+      "content_head": "We need to answer user: \"Explain the difference between unified memory architect",
+      "name": "prose",
+      "kind": "generation"
+    },
+    {
+      "wall_s": 44.17,
+      "prompt_n": 10863,
+      "prompt_ms": 43244.071,
+      "prompt_per_second": 251.20206652144287,
+      "predicted_n": 16,
+      "predicted_ms": 824.52,
+      "predicted_per_second": 19.405229709406687,
+      "draft_n": 11,
+      "draft_n_accepted": 11,
+      "content_sha256": "33a218475704e876",
+      "content_head": "We need to respond to user: \"Summarize the text above in one",
+      "name": "long_prefill",
+      "kind": "prefill"
+    }
+  ]
+}

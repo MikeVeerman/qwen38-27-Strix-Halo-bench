@@ -1,0 +1,43 @@
+{
+  "label": "mtp-c3",
+  "n_predict": 256,
+  "levels": [
+    {
+      "concurrency": 3,
+      "wall_s": 40.38,
+      "requests_ok": 3,
+      "total_generated_tokens": 733,
+      "aggregate_tokens_per_second": 18.15,
+      "per_request_tps_mean": 6.78,
+      "per_request_tps_min": 6.7,
+      "per_request_tps_max": 6.87,
+      "requests": [
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.873946403249163,
+          "prompt_n": 75,
+          "prompt_per_second": 34.916266138298205,
+          "draft_n": 229,
+          "draft_n_accepted": 178
+        },
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.704244129602781,
+          "prompt_n": 111,
+          "prompt_per_second": 51.869595164819145,
+          "draft_n": 243,
+          "draft_n_accepted": 173
+        },
+        {
+          "predicted_n": 221,
+          "predicted_per_second": 6.776478945832538,
+          "prompt_n": 102,
+          "prompt_per_second": 47.57456029679063,
+          "draft_n": 192,
+          "draft_n_accepted": 159
+        }
+      ],
+      "draft_acceptance_pct": 76.8
+    }
+  ]
+}

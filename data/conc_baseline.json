@@ -1,0 +1,98 @@
+{
+  "label": "baseline-no-mtp",
+  "n_predict": 256,
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 36.06,
+      "requests_ok": 1,
+      "total_generated_tokens": 256,
+      "aggregate_tokens_per_second": 7.1,
+      "per_request_tps_mean": 7.23,
+      "per_request_tps_min": 7.23,
+      "per_request_tps_max": 7.23,
+      "requests": [
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 7.233035987744524,
+          "prompt_n": 75,
+          "prompt_per_second": 113.76374455640483,
+          "draft_n": null,
+          "draft_n_accepted": null
+        }
+      ]
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 39.37,
+      "requests_ok": 2,
+      "total_generated_tokens": 512,
+      "aggregate_tokens_per_second": 13.01,
+      "per_request_tps_mean": 6.79,
+      "per_request_tps_min": 6.79,
+      "per_request_tps_max": 6.79,
+      "requests": [
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.790634653775778,
+          "prompt_n": 75,
+          "prompt_per_second": 47.99754252582268,
+          "draft_n": null,
+          "draft_n_accepted": null
+        },
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.790491815428172,
+          "prompt_n": 111,
+          "prompt_per_second": 71.09200522366122,
+          "draft_n": null,
+          "draft_n_accepted": null
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 45.06,
+      "requests_ok": 4,
+      "total_generated_tokens": 980,
+      "aggregate_tokens_per_second": 21.75,
+      "per_request_tps_mean": 6.16,
+      "per_request_tps_min": 6.13,
+      "per_request_tps_max": 6.17,
+      "requests": [
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.173133783890113,
+          "prompt_n": 75,
+          "prompt_per_second": 24.697065791007503,
+          "draft_n": null,
+          "draft_n_accepted": null
+        },
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.1730416423261545,
+          "prompt_n": 111,
+          "prompt_per_second": 36.45183727111694,
+          "draft_n": null,
+          "draft_n_accepted": null
+        },
+        {
+          "predicted_n": 212,
+          "predicted_per_second": 6.12999717297253,
+          "prompt_n": 102,
+          "prompt_per_second": 33.53725298333593,
+          "draft_n": null,
+          "draft_n_accepted": null
+        },
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.173009936737499,
+          "prompt_n": 74,
+          "prompt_per_second": 24.33525296824315,
+          "draft_n": null,
+          "draft_n_accepted": null
+        }
+      ]
+    }
+  ]
+}

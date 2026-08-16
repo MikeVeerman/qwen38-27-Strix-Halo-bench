@@ -1,0 +1,42 @@
+{
+  "label": "baseline-c3",
+  "n_predict": 256,
+  "levels": [
+    {
+      "concurrency": 3,
+      "wall_s": 41.84,
+      "requests_ok": 3,
+      "total_generated_tokens": 733,
+      "aggregate_tokens_per_second": 17.52,
+      "per_request_tps_mean": 6.48,
+      "per_request_tps_min": 6.45,
+      "per_request_tps_max": 6.49,
+      "requests": [
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.4890413272847365,
+          "prompt_n": 75,
+          "prompt_per_second": 31.420074243540764,
+          "draft_n": null,
+          "draft_n_accepted": null
+        },
+        {
+          "predicted_n": 256,
+          "predicted_per_second": 6.489027839703776,
+          "prompt_n": 111,
+          "prompt_per_second": 46.514609987566764,
+          "draft_n": null,
+          "draft_n_accepted": null
+        },
+        {
+          "predicted_n": 221,
+          "predicted_per_second": 6.448176197552512,
+          "prompt_n": 102,
+          "prompt_per_second": 42.755266757235184,
+          "draft_n": null,
+          "draft_n_accepted": null
+        }
+      ]
+    }
+  ]
+}
